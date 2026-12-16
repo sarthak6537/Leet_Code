@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/sarthak6537/Leet_Code/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sarthak6537/Leet_Code/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/sarthak6537/Leet_Code/tree/master/0219-contains-duplicate-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/sarthak6537/Leet_Code/tree/master/0496-next-greater-element-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sarthak6537/Leet_Code/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2094-finding-3-digit-even-numbers](https://github.com/sarthak6537/Leet_Code/tree/master/2094-finding-3-digit-even-numbers) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/sarthak6537/Leet_Code/tree/master/0038-count-and-say) |
 | [0316-remove-duplicate-letters](https://github.com/sarthak6537/Leet_Code/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/sarthak6537/Leet_Code/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/sarthak6537/Leet_Code/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/sarthak6537/Leet_Code/tree/master/0394-decode-string) |
 | [0844-backspace-string-compare](https://github.com/sarthak6537/Leet_Code/tree/master/0844-backspace-string-compare) |
@@ -154,4 +156,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sarthak6537/Leet_Code/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sarthak6537/Leet_Code/tree/master/0496-next-greater-element-i) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
