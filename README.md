@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/sarthak6537/Leet_Code/tree/master/0496-next-greater-element-i) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sarthak6537/Leet_Code/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2094-finding-3-digit-even-numbers](https://github.com/sarthak6537/Leet_Code/tree/master/2094-finding-3-digit-even-numbers) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/sarthak6537/Leet_Code/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sarthak6537/Leet_Code/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/sarthak6537/Leet_Code/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/sarthak6537/Leet_Code/tree/master/0394-decode-string) |
 | [0844-backspace-string-compare](https://github.com/sarthak6537/Leet_Code/tree/master/0844-backspace-string-compare) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/1796-second-largest-digit-in-a-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sarthak6537/Leet_Code/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Stack
