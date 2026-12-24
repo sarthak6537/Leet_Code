@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/sarthak6537/Leet_Code/tree/master/0283-move-zeroes) |
 | [0496-next-greater-element-i](https://github.com/sarthak6537/Leet_Code/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/sarthak6537/Leet_Code/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/sarthak6537/Leet_Code/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/sarthak6537/Leet_Code/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/sarthak6537/Leet_Code/tree/master/0881-boats-to-save-people) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sarthak6537/Leet_Code/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/sarthak6537/Leet_Code/tree/master/0316-remove-duplicate-letters) |
 | [0394-decode-string](https://github.com/sarthak6537/Leet_Code/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/sarthak6537/Leet_Code/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/sarthak6537/Leet_Code/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/sarthak6537/Leet_Code/tree/master/0844-backspace-string-compare) |
 ## Simulation
 |  |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sarthak6537/Leet_Code/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sarthak6537/Leet_Code/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/sarthak6537/Leet_Code/tree/master/0739-daily-temperatures) |
 ## Queue
 |  |
 | ------- |
